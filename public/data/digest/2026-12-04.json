@@ -1,0 +1,883 @@
+{
+  "id": "2026-12-04",
+  "from": "2026-11-28",
+  "to": "2026-12-04",
+  "generated_at": "2026-12-05T09:00:36.152Z",
+  "date_basis": "discovery",
+  "counts": {
+    "items": 32,
+    "welfare": 3
+  },
+  "partial": true,
+  "sources": [
+    {
+      "id": "people-search",
+      "name_zh": "人民网（站内搜索）",
+      "name_en": "People's Daily (site search)",
+      "kind": "news",
+      "status": "ok",
+      "scanned": 116,
+      "relevant": 64,
+      "in_window": 21,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "europepmc-cn",
+      "name_zh": "Europe PMC：中国相关论文",
+      "name_en": "Europe PMC: China-related papers",
+      "kind": "paper",
+      "status": "ok",
+      "scanned": 16,
+      "relevant": 2,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "wanfang",
+      "name_zh": "万方：中国相关论文",
+      "name_en": "Wanfang: China-related papers",
+      "kind": "paper",
+      "status": "failed",
+      "error": "HTTP 403",
+      "from": "2026-11-28",
+      "to": "2026-12-04",
+      "in_window": 0,
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "openalex-cn",
+      "name_zh": "OpenAlex：中国相关论文",
+      "name_en": "OpenAlex: China-related papers",
+      "kind": "paper",
+      "status": "failed",
+      "error": "paper response missing title or id",
+      "from": "2026-11-29",
+      "to": "2026-12-04",
+      "in_window": 2,
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "moa-news",
+      "name_zh": "农业农村部 · 政务动态",
+      "name_en": "Ministry of Agriculture and Rural Affairs: news",
+      "kind": "government",
+      "status": "empty",
+      "scanned": 20,
+      "relevant": 1,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "moa-notices",
+      "name_zh": "农业农村部 · 通知公告",
+      "name_en": "Ministry of Agriculture and Rural Affairs: notices",
+      "kind": "government",
+      "status": "ok",
+      "scanned": 20,
+      "relevant": 2,
+      "in_window": 1,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "cvma",
+      "name_zh": "中国兽医协会",
+      "name_en": "Chinese Veterinary Medical Association",
+      "kind": "association",
+      "status": "ok",
+      "scanned": 63,
+      "relevant": 47,
+      "in_window": 2,
+      "undated": 4,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "sciencenet",
+      "name_zh": "科学网 · 新闻",
+      "name_en": "ScienceNet China: news",
+      "kind": "news",
+      "status": "empty",
+      "scanned": 92,
+      "relevant": 0,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "nahs-work",
+      "name_zh": "全国畜牧总站 · 工作动态",
+      "name_en": "National Animal Husbandry Service: work news",
+      "kind": "government",
+      "status": "failed",
+      "error": "request failed or timed out",
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "in_window": 0,
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "nahs-home",
+      "name_zh": "全国畜牧总站 · 首页",
+      "name_en": "National Animal Husbandry Service: home page",
+      "kind": "government",
+      "status": "failed",
+      "error": "request failed or timed out",
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "in_window": 0,
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "forestry-news",
+      "name_zh": "国家林业和草原局 · 动态",
+      "name_en": "National Forestry and Grassland Administration: news",
+      "kind": "government",
+      "status": "empty",
+      "scanned": 12,
+      "relevant": 0,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "cfa-news",
+      "name_zh": "中国渔业协会 · 协会动态",
+      "name_en": "China Fisheries Association: news",
+      "kind": "association",
+      "status": "ok",
+      "scanned": 9,
+      "relevant": 7,
+      "in_window": 2,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "cfa-notices",
+      "name_zh": "中国渔业协会 · 通知公告",
+      "name_en": "China Fisheries Association: notices",
+      "kind": "association",
+      "status": "empty",
+      "scanned": 10,
+      "relevant": 6,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "calas-news",
+      "name_zh": "中国实验动物学会 · 学会动态",
+      "name_en": "Chinese Association for Laboratory Animal Sciences: news",
+      "kind": "association",
+      "status": "ok",
+      "scanned": 12,
+      "relevant": 10,
+      "in_window": 3,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "calas-notices",
+      "name_zh": "中国实验动物学会 · 通知公告",
+      "name_en": "Chinese Association for Laboratory Animal Sciences: notices",
+      "kind": "association",
+      "status": "empty",
+      "scanned": 12,
+      "relevant": 10,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "calas-industry",
+      "name_zh": "中国实验动物学会 · 行业资讯",
+      "name_en": "Chinese Association for Laboratory Animal Sciences: industry news",
+      "kind": "association",
+      "status": "ok",
+      "scanned": 12,
+      "relevant": 2,
+      "in_window": 1,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "xinhua-food",
+      "name_zh": "新华网 · 食品",
+      "name_en": "Xinhua: food",
+      "kind": "news",
+      "status": "empty",
+      "scanned": 22,
+      "relevant": 0,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "xinhua-local",
+      "name_zh": "新华网 · 地方",
+      "name_en": "Xinhua: local",
+      "kind": "news",
+      "status": "empty",
+      "scanned": 20,
+      "relevant": 0,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "id": "chinanews-live",
+      "name_zh": "中国新闻网 · 即时",
+      "name_en": "China News Service: latest",
+      "kind": "news",
+      "status": "empty",
+      "scanned": 121,
+      "relevant": 0,
+      "in_window": 0,
+      "undated": 0,
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "checked_at": "2026-12-05T08:59:16.793Z"
+    }
+  ],
+  "not_used": [
+    {
+      "name": "农业农村部渔业渔政管理局 yyj.moa.gov.cn",
+      "why": "times out from our servers"
+    },
+    {
+      "name": "农业农村部畜牧兽医局 xmsyj.moa.gov.cn",
+      "why": "times out from our servers"
+    },
+    {
+      "name": "全国水产技术推广总站 nftec.agri.cn",
+      "why": "times out"
+    },
+    {
+      "name": "中国水产科学研究院 cafs.ac.cn",
+      "why": "times out"
+    },
+    {
+      "name": "动物福利国际合作委员会 iccaw.org.cn",
+      "why": "HTTP 503"
+    },
+    {
+      "name": "农民日报 farmer.com.cn",
+      "why": "HTTP 403"
+    },
+    {
+      "name": "新华网搜索 so.news.cn",
+      "why": "HTTP 405 to scripted requests; revisit"
+    },
+    {
+      "name": "中国水产频道 fishfirst.cn",
+      "why": "list pages not updated since 2018"
+    },
+    {
+      "name": "CNKI",
+      "why": "no authenticated search integration configured"
+    },
+    {
+      "name": "WeChat official accounts",
+      "why": "much of the timely material is here, but there is no open feed and scraping breaks WeChat's terms"
+    },
+    {
+      "name": "Crossref by journal ISSN",
+      "why": "most Chinese animal-science journals are not in Crossref or not current there"
+    },
+    {
+      "name": "中国畜牧业协会 caaa.cn",
+      "why": "connection fails from our servers"
+    },
+    {
+      "name": "中国畜牧兽医学会 caav.org.cn",
+      "why": "connection reset"
+    },
+    {
+      "name": "中国动物疫病预防控制中心 cadc.net.cn",
+      "why": "connection fails; the host answers with a block page"
+    },
+    {
+      "name": "全国畜牧总站 nahs.org.cn 农业农村部信息栏 (/dt/nyncbxx/)",
+      "why": "reposts moa.gov.cn news, already covered by moa-news"
+    },
+    {
+      "name": "生态环境部 mee.gov.cn 要闻 (/ywdt/hjywnews/)",
+      "why": "reachable with dated links, but the list is climate and COP news; no animal items in a six-week check. Biodiversity list (/ywgz/zrstbh/swdyxbh/) last updated 2025-08"
+    },
+    {
+      "name": "中国渔业报 / 中国水产养殖网 cnfm.com.cn, shuichan.cc",
+      "why": "cnfm.com.cn serves a default nginx page; shuichan.cc does not connect"
+    },
+    {
+      "name": "新华网搜索 so.news.cn (retried)",
+      "why": "still HTTP 405 to scripted requests; section lists news.cn/food and /local are used instead"
+    },
+    {
+      "name": "中国日报搜索 newssearch.chinadaily.com.cn",
+      "why": "JSON endpoint works but is relevance-ranked and English-only; one hit in 2.5 months, about Kenya. A new reader is not worth it"
+    },
+    {
+      "name": "中国日报 chinadaily.com.cn 栏目页",
+      "why": "English; no animal section; no RSS (feed URLs return 404)"
+    },
+    {
+      "name": "ChinaXiv chinaxiv.org",
+      "why": "HTTP 403 to scripted requests, including search"
+    },
+    {
+      "name": "百度学术 xueshu.baidu.com",
+      "why": "HTTP 403; no public API"
+    },
+    {
+      "name": "万方/知网开放目录 (CNKI cnki.net)",
+      "why": "home page is a JS redirect; no open list of new items"
+    },
+    {
+      "name": "动物营养学报 chinajan.com",
+      "why": "reachable, but the current-issue page has no per-article dates (pages show the render date); issue labels only"
+    },
+    {
+      "name": "中国畜牧杂志 zgxmzz.cn",
+      "why": "single-page app; list is not in the HTML"
+    },
+    {
+      "name": "畜牧兽医学报、水产学报、中国兽医科学 journal sites",
+      "why": "domains tried (xmsyxb, jfc.shou.edu.cn, zgsykx.cn and others) do not connect or have been taken over by spam pages"
+    },
+    {
+      "name": "中国小动物保护协会 cnsapa.org",
+      "why": "site is an 'under construction' page"
+    },
+    {
+      "name": "中国动物保护 NGO sites: 亚洲动物基金 animalsasia.org/cn, 它基金 tajiorg.org, 野生救援 wildaid.org.cn, 中国绿发会 cbcgdf.org, 国际爱护动物基金会 fourpawsinternational.org.cn",
+      "why": "HTTP 403 or no connection from our servers"
+    },
+    {
+      "name": "世界自然基金会中国 wwfchina.org",
+      "why": "reachable, but pages are script-built and carry no dated article links"
+    },
+    {
+      "name": "中国野生动物保护协会 cwca.org.cn",
+      "why": "connection fails"
+    },
+    {
+      "name": "微博 Weibo",
+      "why": "login wall and no open feed; scraping breaks the terms of use"
+    },
+    {
+      "name": "Crossref (retried)",
+      "why": "HTTP 429 on a trial query; already ruled out above for coverage"
+    },
+    {
+      "name": "国家林草局 forestry.gov.cn 首页",
+      "why": "connection resets; only /main/586/index.html answers (configured as forestry-news, which may fail on some days)"
+    }
+  ],
+  "items": [
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://jl.people.com.cn/n2/2026/1202/c349771-41767462.html",
+      "title": "安图警民联动！成功救助国家一级保护动物秃鹫",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "welfare",
+      "matched": [
+        "保护动物",
+        "动物"
+      ],
+      "first_seen_at": "2026-12-02T22:41:30.842Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://jl.people.com.cn/n2/2026/1130/c349771-41765422.html",
+      "title": "图们市林业局扎实推进全年野生动物保护工作见实效",
+      "date": "2026-11-30",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "welfare",
+      "matched": [
+        "动物保护",
+        "动物",
+        "野生动物"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "openalex-cn",
+      "kind": "paper",
+      "provider_id": "https://openalex.org/W7241578019",
+      "doi": "10.17576/juum-2026-3602-01",
+      "url": "https://doi.org/10.17576/juum-2026-3602-01",
+      "title": "Balancing animal welfare and trade liberalisation: EU regulatory implications for chinese exporters",
+      "date": "2026-11-30",
+      "lang": "en",
+      "title_lang": "en",
+      "china_basis": "text_mention",
+      "venue": "Jurnal Undang-Undang dan Masyarakat",
+      "tier": "welfare",
+      "matched": [
+        "welfare",
+        "animal welfare",
+        "animal"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "openalex-cn",
+      "kind": "paper",
+      "provider_id": "https://openalex.org/W7241595547",
+      "doi": "10.1007/s10499-026-02764-z",
+      "url": "https://doi.org/10.1007/s10499-026-02764-z",
+      "title": "Effects of stocking density on physiological stress, oxidative status, and gut microbiota in juvenile gibel carp (Carassius gibelio var. CAS V) cultured in an experimental land-based recirculating aquaculture system (RAS)",
+      "date": "2026-11-30",
+      "lang": "en",
+      "title_lang": "en",
+      "china_basis": "affiliation",
+      "venue": "Aquaculture International",
+      "tier": "related",
+      "matched": [
+        "stocking density",
+        "aquaculture",
+        "carp"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://hi.people.com.cn/n2/2026/1204/c231190-41769853.html",
+      "title": "赋能“从农田到餐桌” 亚洲农林专家在琼共探自然受益转型路径",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物福利",
+        "福利"
+      ],
+      "first_seen_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://ah.people.com.cn/n2/2026/1204/c374164-41770200.html",
+      "title": "长丰县朱巷镇：守护生灵绿意 厚植生态底色",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://edu.people.com.cn/n1/2026/1204/c1006-40845580.html",
+      "title": "低空经济加速“起飞”，百万人才缺口如何补",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://xz.people.com.cn/n2/2026/1203/c138901-41768532.html",
+      "title": "自治区十二届人大常委会第二十六次会议开幕",
+      "date": "2026-12-03",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-04T01:58:33.336Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://gx.people.com.cn/n2/2026/1203/c394027-41768482.html",
+      "title": "爱鸟护鸟科普走进东星小学",
+      "date": "2026-12-03",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-04T01:58:33.336Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://gz.people.com.cn/n2/2026/1203/c383899-41768391.html",
+      "title": "黎平：集市巡护亮剑 守护侗乡生灵",
+      "date": "2026-12-03",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-04T01:58:33.336Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://gz.people.com.cn/n2/2026/1203/c411279-41768733.html",
+      "title": "台江县召开保护鸟类专项行动工作调度会",
+      "date": "2026-12-03",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-04T01:58:33.336Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://tj.people.com.cn/n2/2026/1202/c375366-41767025.html",
+      "title": "北方最大蛋业全产业链项目落地滨海新区",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "福利"
+      ],
+      "first_seen_at": "2026-12-02T22:41:30.842Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://ah.people.com.cn/n2/2026/1202/c374164-41767372.html",
+      "title": "安徽固镇：推进网格化管理 筑牢鸟类保护防线",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-02T22:41:30.842Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://gx.people.com.cn/n2/2026/1202/c179409-41767881.html",
+      "title": "筑牢鸟类等野生动物资源保护防线",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物",
+        "野生动物",
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-04T01:58:33.336Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://bj.people.com.cn/n2/2026/1201/c14540-41766139.html",
+      "title": "从野鸭湖到密云水库 看北京如何守护候鸟迁徙",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "鸭",
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://bj.people.com.cn/n2/2026/1201/c14540-41765971.html",
+      "title": "官厅水库迎来陌生的“老朋友”",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://jl.people.com.cn/n2/2026/1201/c349771-41765945.html",
+      "title": "安图：清山清套清网 守好野生动物“越冬关”",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物",
+        "野生动物",
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://gx.people.com.cn/n2/2026/1201/c349603-41766740.html",
+      "title": "阳朔法院：开展漓江生态保护法治宣传活动",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-02T22:41:30.842Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://gx.people.com.cn/n2/2026/1130/c179409-41764916.html",
+      "title": "现场拆网、救助飞鸟！环江思恩镇重拳整治非法捕鸟",
+      "date": "2026-11-30",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://hi.people.com.cn/n2/2026/1129/c231190-41764429.html",
+      "title": "立足自贸港链接全球 2026亚洲公益论坛在琼举办",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-11-30T09:49:30.240Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://world.people.com.cn/n1/2026/1129/c1002-40842324.html",
+      "title": "记者手记丨中比熊猫情缘开启新篇章",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-11-30T09:49:30.240Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://he.people.com.cn/n2/2026/1129/c192235-41764204.html",
+      "title": "河北辛集：候鸟用翅膀“投票” 老工业城“绿”出圈",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-11-30T09:49:30.240Z"
+    },
+    {
+      "source": "people-search",
+      "kind": "news",
+      "url": "http://fj.people.com.cn/n2/2026/1128/c181466-41763918.html",
+      "title": "珍稀候鸟IP当上“创意总监” 福建解锁护鸟兴产新玩法",
+      "date": "2026-11-28",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "mention",
+      "matched": [
+        "动物保护"
+      ],
+      "first_seen_at": "2026-11-29T08:41:30.845Z"
+    },
+    {
+      "source": "cfa-news",
+      "kind": "association",
+      "url": "http://www.china-cfa.org/xwzx/xydt/2026/1204/1784.html",
+      "title": "国际供求 | 觅窄螯螯虾苗种合作",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "虾"
+      ],
+      "first_seen_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "source": "calas-news",
+      "kind": "association",
+      "url": "http://www.calas.org.cn/article/view?cid=8_19_8371",
+      "title": "2026年实验动物模型高质量发展研讨会在成都召开",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "动物",
+        "实验动物"
+      ],
+      "first_seen_at": "2026-12-05T08:59:16.793Z"
+    },
+    {
+      "source": "moa-notices",
+      "kind": "government",
+      "url": "http://www.moa.gov.cn/govpublic/xmsyj/202612/t20261203_6489961.htm",
+      "title": "农业农村部办公厅 公安部办公厅关于进一步做好含替来他明兽药监管工作的通知",
+      "date": "2026-12-03",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "兽药"
+      ],
+      "first_seen_at": "2026-12-04T01:58:33.336Z"
+    },
+    {
+      "source": "calas-industry",
+      "kind": "association",
+      "url": "http://www.calas.org.cn/article/view?cid=8_22_8370",
+      "title": "国家重点研发计划“实验动物质量精准监管与安全性评价关键技术研究” 2026年度项目进展研讨会顺利召开",
+      "date": "2026-12-03",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "动物",
+        "实验动物"
+      ],
+      "first_seen_at": "2026-12-04T01:58:33.336Z"
+    },
+    {
+      "source": "cvma",
+      "kind": "association",
+      "url": "https://www.cvma.org.cn/6848/202612/74772.html",
+      "title": "中国兽医协会关于召开2026年鸽病诊疗培训班的通知（第二轮）",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "兽医"
+      ],
+      "first_seen_at": "2026-12-02T22:41:30.842Z"
+    },
+    {
+      "source": "cvma",
+      "kind": "association",
+      "url": "https://www.cvma.org.cn/6849/202612/74769.html",
+      "title": "农业农村部畜牧兽医局关于公布兽药非临床研究质量管理规范和兽药临床试验质量管理规范监督检查结果（第六十三批）的通知",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "畜",
+        "兽医",
+        "兽药"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "cfa-news",
+      "kind": "association",
+      "url": "http://www.china-cfa.org/xwzx/xydt/2026/1130/1782.html",
+      "title": "中国渔业协会发布《2026全国海参产业发展报告》",
+      "date": "2026-11-30",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "渔业"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "calas-news",
+      "kind": "association",
+      "url": "http://www.calas.org.cn/article/view?cid=8_19_8368",
+      "title": "“开放 融合 创新——实验动物科学技术分论坛”在广州圆满举行",
+      "date": "2026-11-30",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "动物",
+        "实验动物"
+      ],
+      "first_seen_at": "2026-12-01T17:21:41.283Z"
+    },
+    {
+      "source": "calas-news",
+      "kind": "association",
+      "url": "http://www.calas.org.cn/article/view?cid=8_19_8366",
+      "title": "第三个亚洲实验动物日｜感恩无声奉献，共筑亚洲生命科学",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title_lang": "zh-Hans",
+      "tier": "animal",
+      "matched": [
+        "动物",
+        "实验动物"
+      ],
+      "first_seen_at": "2026-11-30T09:49:30.240Z"
+    }
+  ]
+}
